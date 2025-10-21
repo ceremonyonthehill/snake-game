@@ -1,0 +1,20 @@
+# Build directories
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.vscode/
+*.user
+*.suo
+
+# MonoGame content pipeline
+Content/bin/
+Content/obj/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Other
+*.log
